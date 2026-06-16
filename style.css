@@ -1,0 +1,48 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#menu {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+#menuBtn {
+    display: none;
+}
+
+.card {
+    border: 1px solid;
+    padding: 10px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+#products div {
+    border: 1px solid;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    #menuBtn {
+        display: block;
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #menu.show {
+        display: flex;
+    }
+}
